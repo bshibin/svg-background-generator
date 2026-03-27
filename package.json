@@ -1,0 +1,30 @@
+{
+  "name": "svg-background-generator",
+  "version": "1.0.0",
+  "description": "Generate high-quality random SVG background images based on a given color palette.",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "tsup --watch"
+  },
+  "keywords": [
+    "svg",
+    "generator",
+    "background",
+    "pattern",
+    "random",
+    "palette"
+  ],
+  "author": "Shibin",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
+  }
+}
